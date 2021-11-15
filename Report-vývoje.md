@@ -1,0 +1,5 @@
+## 12-14. 11. 2021
+
+Začal jsem s vývojem aplikace. Rozhodl jsem se vyzkoušet framework postavený nad Reactem, Next.js, jelikož jsem ho chtěl vyzkoušet již delší dobu, především kvůli tomu, že přináší jednoduše použitelný Server Side Rendering do Reactu a tím pádem ruší hlavní nevýhody vývoje aplikací jako Single Page Application.
+
+Protože je Next.js vyvíjen společností Vercel, která nabízí i nasazení pro tyto aplikace (přímo optimalizované), navíc zdarma SSL, tak jsem se rozhodl využít přímo to. Bohužel nenabízí zase databázi, tak tu jsem si vytvořil na Heroku (Heroku PostgreSQL).
