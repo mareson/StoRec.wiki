@@ -1,8 +1,8 @@
-## 15. 11. 2021
+# 15. 11. 2021
 
 Vytvoření OpenAPI specifikace a databázového schématu.
 
-## 12-14. 11. 2021
+# 12-14. 11. 2021
 
 Začal jsem s vývojem aplikace. Rozhodl jsem se vyzkoušet framework postavený nad Reactem, Next.js, jelikož jsem ho chtěl vyzkoušet již delší dobu, především kvůli tomu, že přináší jednoduše použitelný Server Side Rendering do Reactu a tím pádem ruší hlavní nevýhody vývoje aplikací jako Single Page Application.
 
