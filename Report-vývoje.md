@@ -1,3 +1,7 @@
+# 17. 11. 2021
+
+Vytvoření API účtenek (zatím bez fotek) a první propojení formuláře na front-endu s API endpointem.
+
 # 15. 11. 2021
 
 Vytvoření OpenAPI specifikace a databázového schématu.
