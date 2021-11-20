@@ -1,3 +1,7 @@
+# 20. 11. 2021
+
+Napojení na Google Optical Character Recognition. Rozpoznávání textu z vyfocených účtenek a ukládání těchto fotek pomocí Cloudinary API. Editace a ukládání účtenek byla dokončena (kromě kontroly, zda fotka splňuje velikost a formát a mazání účtenek a fotek).
+
 # 17. 11. 2021
 
 Vytvoření API účtenek (zatím bez fotek) a první propojení formuláře na front-endu s API endpointem.
