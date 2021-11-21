@@ -1,3 +1,7 @@
+# 21. 11. 2021
+
+Aplikaci jsem nasadil na Heroku (místo Vercelu), protože Heroku mění údaje k přístupu k databázi a způsobovalo to problémy. Dále jsem řešil problém při buildu aplikace, který byl způsoben alpha verzí LoadingButton komponenty z Material UI knihovny verze 5.
+
 # 20. 11. 2021
 
 Napojení na Google Optical Character Recognition. Rozpoznávání textu z vyfocených účtenek a ukládání těchto fotek pomocí Cloudinary API. Editace a ukládání účtenek byla dokončena (kromě kontroly, zda fotka splňuje velikost a formát a mazání účtenek a fotek).
