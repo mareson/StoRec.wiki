@@ -1,3 +1,7 @@
+# 25. 11. 2021
+
+Dokončení aplikace pro účely předmětu VIA. Aplikace je propojená se 2 externími službami, rozpoznává text a umí vyhledávat v textu mezi účtenkami. Pokud dojde k vypršení nastavené záruky, účtenka z červená, zároveň je ve vyhledávání nejvýše, uživatel ji může odstranit, nebo archivovat.
+
 # 21. 11. 2021
 
 Aplikaci jsem nasadil na Heroku (místo Vercelu), protože Heroku mění údaje k přístupu k databázi a způsobovalo to problémy. Dále jsem řešil problém při buildu aplikace, který byl způsoben alpha verzí LoadingButton komponenty z Material UI knihovny verze 5.
